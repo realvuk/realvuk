@@ -1,16 +1,15 @@
-# About Me:
-I’m a PhD researcher at the Jožef Stefan Institute, part of the Marie Skłodowska-Curie DATAVYSTS network, where I develop trustworthy AI tools to enhance political participation and digital transparency.
+### Vuk Dinić — Computational Sociologist & NLP Researcher
 
-With a Master’s in Sociology focused on political culture and over four years of experience as a data scientist, I bridge the gap between people and data. My work combines computational social science and machine learning to make complex social phenomena understandable and actionable. I focus on one goal: turning data into insight that empowers society.
+PhD researcher at the [Jožef Stefan Institute](https://www.ijs.si/) (Dept. of Knowledge Technologies) within the MSCA [DATAVYSTS](https://datavysts.eu/) doctoral network. I evaluate how large language models reason across underrepresented languages, dialects, and competing social perspectives.
 
-I work fluently in Python, R, and SQL, and have built analytical solutions using Power BI, Tableau, and open-source libraries to support research, policy, and strategic decision-making.
+**Current Research**
+- **Multilingual & Dialectal LLM Evaluation:** Benchmarking physical commonsense, metaphor detection, and tokenization robustness across South Slavic varieties.
+- **Pluralistic Alignment & Deliberative AI:** Multi-agent debate pipelines and evaluation frameworks that measure perspective diversity rather than hollow consensus.
+- **Political Discourse & Web Corpora:** Persistence in web-crawled corpora (CLASSLA-web) and parliamentary speech analysis.
 
-What sets my approach apart is the human context — I don’t just analyze data; I interpret it through the lens of behavior, values, and culture.
+**Selected Work**
+- **[AI Compass](https://realvuk.github.io/ai-compass)** — Interactive tool mapping positions across core AI fault lines ([code](https://github.com/realvuk/ai-compass) | [essay](https://vukdinic.com/projects/ai-compass/))
+- **[NLP_Serbia](https://github.com/realvuk/NLP_Serbia)** — Stopwords and sentiment resources for Serbian NLP
+- **Papers & Preprints** — Full publication list on [Google Scholar]([YOUR_SCHOLAR_URL](https://scholar.google.com/citations?user=TG_G8AEAAAAJ&hl=en)) and [vukdinic.com](https://vukdinic.com)
 
-Research interests: AI ethics, NLP in politics, computational sociology, digital transparency, education, and hip-hop as a cultural data source.
-
-Let’s connect if you’re exploring the intersection of technology and society.
-
----
-[![](https://visitcount.itsvg.in/api?id=realvuk&icon=0&color=0)](https://visitcount.itsvg.in)
-
+**Stack:** Python, PyTorch, Hugging Face, MLX, R, SQL, Linux/Slurm
