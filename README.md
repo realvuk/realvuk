@@ -10,6 +10,6 @@ PhD researcher at the [Jožef Stefan Institute](https://www.ijs.si/) (Dept. of K
 **Selected Work**
 - **[AI Compass](https://realvuk.github.io/ai-compass)** — Interactive tool mapping positions across core AI fault lines ([code](https://github.com/realvuk/ai-compass) | [essay](https://vukdinic.com/projects/ai-compass/))
 - **[NLP_Serbia](https://github.com/realvuk/NLP_Serbia)** — Stopwords and sentiment resources for Serbian NLP
-- **Papers & Preprints** — Full publication list on [Google Scholar]([YOUR_SCHOLAR_URL](https://scholar.google.com/citations?user=TG_G8AEAAAAJ&hl=en)) and [vukdinic.com](https://vukdinic.com)
+- **Papers & Preprints** — Full publication list on [Google Scholar](https://scholar.google.com/citations?user=TG_G8AEAAAAJ&hl=en) and [vukdinic.com](https://vukdinic.com)
 
 **Stack:** Python, PyTorch, Hugging Face, MLX, R, SQL, Linux/Slurm
